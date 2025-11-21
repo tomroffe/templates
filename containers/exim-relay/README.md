@@ -1,4 +1,4 @@
-# Debian Exim mail relay
+# Exim Mail Relay
 
 ## Generate RSA2048 DKIM key pair
 
@@ -14,7 +14,8 @@ openssl rsa -in dkim-private.key -pubout -outform DER |
 
 ## Create and Sign domain certificate (acme.sh/)
 
-Add an environment variable entries for DNS provider in `.envrc` or `docker-compose.yaml` e.g.
+Add an environment variable entries for DNS provider in `.envrc`
+or `docker-compose.yaml` e.g.
 
 ```yaml
     environment:
